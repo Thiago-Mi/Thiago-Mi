@@ -1,20 +1,30 @@
-<a href="https://thiago-mi.github.io/?lang=pt"><img src="assets/hero-pt.svg" alt="Thiago Miranda Aboboreira. Um cavaleiro em pixel art diante de um castelo. Clique para jogar." width="100%"></a>
+<a href="https://thiago-mi.github.io/?lang=pt"><img src="assets/hero-pt.svg" alt="Thiago Miranda Aboboreira. Um mapa de metrô em que cada linha é uma área e cada baldeação é um projeto. Clique para explorar." width="100%"></a>
 
 [English](README.md) · **Português**
 
-Construo sistemas de gestão de ponta a ponta: dados, API, interface, infraestrutura e IA. Trabalho para organizações sob regulação, onde todo número precisa ter explicação e cada pessoa só pode ver o que é dela.
+Sou desenvolvedor full stack, de dados e IA. Levo o sistema do banco até a tela, coloco no ar e traduzo norma e lei em software que as pessoas conseguem usar.
 
-**[Jogar o RPG do portfólio](https://thiago-mi.github.io/?lang=pt)** · [Ir direto aos sistemas](https://thiago-mi.github.io/?lang=pt#sistemas) · [LinkedIn](https://www.linkedin.com/in/thiago-ma/) · [E-mail](mailto:engcmpthiagom@gmail.com)
+**[Explorar o mapa interativo](https://thiago-mi.github.io/?lang=pt)** · [Competências](https://thiago-mi.github.io/?lang=pt#skills) · [Experiência](https://thiago-mi.github.io/?lang=pt#work) · [LinkedIn](https://www.linkedin.com/in/thiago-ma/) · [E-mail](mailto:engcmpthiagom@gmail.com)
+
+## Com o que trabalho
+
+| Área | Tecnologias |
+|:--|:--|
+| **1. Front-end** | Angular, React, ng-zorro, Tailwind |
+| **2. Back-end** | Django, DRF, FastAPI, Celery, Python |
+| **3. Dados** | PostgreSQL, SQL Server, T-SQL, pgvector |
+| **4. IA** | TensorFlow, Keras, Ollama, LiteLLM, DSPy |
+| **5. Infra e automação** | Docker, GitHub Actions, Oracle Cloud, OAuth2/OIDC, Playwright |
 
 ## Cinco sistemas e uma pesquisa
 
-Clique em qualquer faixa para testar uma versão pequena e funcional. Os originais foram feitos sob contrato e o código é privado.
+Os números em cada placa são as áreas acima. Clique em uma para abrir a demonstração. Os originais foram feitos sob contrato e o código é privado.
 
-<a href="https://thiago-mi.github.io/?lang=pt#transparencia"><img src="assets/transparencia-pt.svg" alt="Transparência Pública" width="100%"></a>
+<a href="https://thiago-mi.github.io/demos/transparencia/?lang=pt"><img src="assets/transparencia-pt.svg" alt="Transparência Pública" width="100%"></a>
 
 SaaS para vários órgãos públicos. Lê as avaliações externa e interna, monta o plano de ação do ano, divide tarefas por setor e prazo e emite o relatório oficial em PDF. A equipe deixou de produzir documento para executar plano.
 
-**[Marque o que foi publicado e veja o selo mudar](https://thiago-mi.github.io/?lang=pt#transparencia)**
+**[Avalie um órgão, cumpra o plano com evidências e emita o relatório](https://thiago-mi.github.io/demos/transparencia/?lang=pt)**
 
 <details><summary>Como é construído</summary>
 
@@ -24,11 +34,11 @@ Django, DRF, PostgreSQL, Celery, Angular, React, Tailwind, Docker
 
 </details>
 
-<a href="https://thiago-mi.github.io/?lang=pt#escuta"><img src="assets/escuta-pt.svg" alt="Escuta Social" width="100%"></a>
+<a href="https://thiago-mi.github.io/demos/escuta/?lang=pt"><img src="assets/escuta-pt.svg" alt="Escuta Social" width="100%"></a>
 
 Recebe o que o cidadão relata à ouvidoria, sugere os temas de cada mensagem e confere se os portais públicos mostram o que a norma exige. Dá para apontar a palavra exata que levou a cada classificação.
 
-**[Escreva uma reclamação e veja a classificação](https://thiago-mi.github.io/?lang=pt#escuta)**
+**[Importe mensagens, mude as regras e verifique um portal](https://thiago-mi.github.io/demos/escuta/?lang=pt)**
 
 <details><summary>Como é construído</summary>
 
@@ -38,11 +48,11 @@ Python, Playwright, PostgreSQL
 
 </details>
 
-<a href="https://thiago-mi.github.io/?lang=pt#erp"><img src="assets/erp-pt.svg" alt="ERP corporativo" width="100%"></a>
+<a href="https://thiago-mi.github.io/demos/erp/?lang=pt"><img src="assets/erp-pt.svg" alt="ERP corporativo" width="100%"></a>
 
-Contratos, financeiro, fiscal e comercial numa fonte única. O financeiro fecha o mês sabendo de qual contrato veio cada valor.
+Contratos, financeiro, fiscal e comercial em uma fonte única, em que todo lançamento leva ao contrato de origem. Substituiu planilhas e sistemas que não conversavam.
 
-**[Mude um contrato e rastreie o valor](https://thiago-mi.github.io/?lang=pt#erp)**
+**[Aprove um contrato, volte no tempo e compare três formas de consultar o banco](https://thiago-mi.github.io/demos/erp/?lang=pt)**
 
 <details><summary>Como é construído</summary>
 
@@ -52,11 +62,11 @@ SQL Server, T-SQL, Django, FastAPI, React, Docker, OAuth2/OIDC
 
 </details>
 
-<a href="https://thiago-mi.github.io/?lang=pt#ia"><img src="assets/ia-pt.svg" alt="Plataforma de IA" width="100%"></a>
+<a href="https://thiago-mi.github.io/demos/ia/?lang=pt"><img src="assets/ia-pt.svg" alt="Plataforma de IA" width="100%"></a>
 
 Responde perguntas sobre documentos próprios citando a fonte. Quando a base não cobre o assunto, diz que não sabe em vez de inventar.
 
-**[Faça uma pergunta que ele se recusa a responder](https://thiago-mi.github.io/?lang=pt#ia)**
+**[Acompanhe cada etapa de uma resposta, inclua documentos e meça a qualidade](https://thiago-mi.github.io/demos/ia/?lang=pt)**
 
 <details><summary>Como é construído</summary>
 
@@ -66,11 +76,11 @@ FastAPI, pgvector, Ollama, LiteLLM, DSPy, Oracle Cloud, GitHub Actions
 
 </details>
 
-<a href="https://thiago-mi.github.io/?lang=pt#dashboards"><img src="assets/dashboards-pt.svg" alt="Dashboards de gestão" width="100%"></a>
+<a href="https://thiago-mi.github.io/demos/dashboards/?lang=pt"><img src="assets/dashboards-pt.svg" alt="Dashboards de gestão" width="100%"></a>
 
 Juntam bancos corporativos e ferramentas de gestão numa visão por papel. Cada gestor abre o mesmo endereço e vê só o que é dele.
 
-**[Troque de usuário e veja o recorte](https://thiago-mi.github.io/?lang=pt#dashboards)**
+**[Troque de usuário, filtre, detalhe e tente ver o que não pode](https://thiago-mi.github.io/demos/dashboards/?lang=pt)**
 
 <details><summary>Como é construído</summary>
 
@@ -80,11 +90,11 @@ Angular, Django, SQL Server, ng-zorro, REST
 
 </details>
 
-<a href="https://thiago-mi.github.io/?lang=pt#ecg"><img src="assets/ecg-pt.svg" alt="ECG sintético para diagnósticos raros" width="100%"></a>
+<a href="https://thiago-mi.github.io/demos/ecg/?lang=pt"><img src="assets/ecg-pt.svg" alt="ECG sintético para diagnósticos raros" width="100%"></a>
 
 Trabalho de conclusão no CEFET-MG. As doenças mais graves são as que têm menos exemplos, e é nelas que o classificador falha. A proposta é gerar exames sintéticos dessas classes e medir se o classificador melhora de verdade.
 
-**[Tente reconhecer o ritmo](https://thiago-mi.github.io/?lang=pt#ecg)**
+**[Gere exames, teste seu olho e treine um classificador no navegador](https://thiago-mi.github.io/demos/ecg/?lang=pt)**
 
 <details><summary>Como é construído</summary>
 
@@ -102,6 +112,13 @@ TensorFlow, Keras, Python, Django, React, LaTeX
 - **Isolamento se confere tela a tela.** Filtro vazio nunca pode virar acesso a tudo.
 - **Script aplicado não se altera.** Parâmetro novo vai no fim da assinatura. No meio, ele grava no campo errado sem avisar.
 - **Build de produção antes do commit.** Verificador de tipos e testes deixam passar erro de template.
+
+## Projetos abertos
+
+- **[Reskin](https://thiago-mi.github.io/reskin/reskin.html)** (2026): um jogo com três direções de arte. Animação, som e interface feitos só com código.
+- **[Controle de sistemas](https://github.com/Thiago-Mi/Projeto-Integrado-de-Controle-de-Sistemas)** (2025): aplicativo em Python para projetar e comparar controladores P, PI e PID.
+- **[Diagnóstico por sintomas](https://github.com/Thiago-Mi/Symptom-Based-Diagnostic-Inference-System)** (2024): motor de regras que infere diagnósticos possíveis e o grau de certeza de cada um.
+- **[Resistência do concreto](https://github.com/Thiago-Mi/Concrete_Strengh_Prediction)** (2023): modelo de aprendizado de máquina que prevê a resistência a partir da receita.
 
 ## Contato
 
