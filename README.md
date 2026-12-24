@@ -1,95 +1,108 @@
-<div align="center">
+<a href="https://thiago-mi.github.io/"><img src="assets/hero.svg" alt="Thiago Miranda Aboboreira. A pixel art knight in front of a castle. Click to play." width="100%"></a>
 
-<img src="assets/hero.svg" alt="Thiago Miranda Aboboreira — full-stack :: data :: ai" width="100%">
+**English** · [Português](README.pt-BR.md)
 
-**Português** · [English](README.en.md)
+I build management systems end to end: data, API, interface, infrastructure and AI. I work for regulated organisations, where every number has to be explained and each person may only see what is theirs.
 
-</div>
+**[Play the portfolio RPG](https://thiago-mi.github.io/)** · [Go straight to the systems](https://thiago-mi.github.io/#sistemas) · [LinkedIn](https://www.linkedin.com/in/thiago-ma/) · [Email](mailto:engcmpthiagom@gmail.com)
 
-Construo sistemas de ponta a ponta — modelagem de dados, API, interface, infraestrutura e modelos de IA. Trabalho principalmente com software de gestão para organizações que operam sob regulação: ambientes em que o número precisa ser auditável, o acesso precisa ser segmentado e o documento gerado precisa ter validade formal.
+## Five systems and one research project
 
-Fecho Engenharia de Computação no CEFET-MG, com pesquisa em visão computacional aplicada a sinais clínicos.
+Click any strip to try a small working version. The originals were built under contract and their code is private.
 
-## Sistemas
+<a href="https://thiago-mi.github.io/#transparencia"><img src="assets/transparencia.svg" alt="Public Transparency" width="100%"></a>
 
-| Plataforma de Transparência Pública | SaaS multitenant para órgãos públicos |
-|:--|:--|
-| **O que faz** | Consolida avaliação externa e autoavaliação interna, gera o diagnóstico e o plano anual de ação, distribui responsabilidades por setor e prazo, registra evidências de cumprimento e emite os relatórios oficiais em PDF. |
-| **O que proporciona** | Substitui um ciclo manual de planilhas, documentos avulsos e relatórios redigidos à mão por um fluxo contínuo e rastreável. A equipe para de produzir documento e passa a executar plano, com o histórico de cada decisão preservado para auditoria. |
-| **Arquitetura** | Multitenant com isolamento por organização · processamento assíncrono em fila · geração documental no servidor · cifra em repouso para dados sensíveis · design system próprio |
-| **Stack** | `Django` `DRF` `PostgreSQL` `Celery` `Angular` `React` `Tailwind` `Docker` |
+SaaS for many public bodies. It reads external and internal assessments, writes the yearly action plan, splits tasks by department and deadline, and issues the official PDF report. The team stopped producing documents and started carrying out the plan.
 
-| Módulo de Escuta Social | Ouvidoria, integrado à plataforma de transparência |
-|:--|:--|
-| **O que faz** | Importa acervos de manifestações do cidadão, propõe classificação automática por tema com um classificador determinístico multirrótulo, e monitora portais públicos comparando o que está publicado com o que a norma exige. |
-| **O que proporciona** | Triagem que dependia de leitura manual passa a chegar pré-classificada. A gestão enxerga o que o cidadão mais demanda, por tema e por período, e identifica lacunas de publicação antes que a fiscalização as encontre. |
-| **Arquitetura** | Pipeline de ingestão com normalização de formatos heterogêneos · classificação determinística e auditável, sem caixa-preta sobre decisão que afeta cidadão · coleta automatizada com navegador headless · série histórica por rodada |
-| **Stack** | `Python` `Playwright` `PostgreSQL` `processamento de linguagem determinístico` |
+**[Tick what was published and watch the seal change](https://thiago-mi.github.io/#transparencia)**
 
-| ERP corporativo | Contratos, financeiro, fiscal e comercial |
-|:--|:--|
-| **O que faz** | Controla o ciclo de vida do contrato com aditivos e reajustes ao longo da vigência, apura comissionamento, emite e concilia documentos fiscais, e acompanha o funil comercial da prospecção ao fechamento. |
-| **O que proporciona** | Troca um conjunto de planilhas e sistemas isolados por uma fonte única de verdade. O financeiro fecha competência com rastreabilidade do lançamento até o contrato de origem, e a área comercial enxerga o que de fato virou receita. |
-| **Arquitetura** | Domínio modelado no banco com versionamento controlado de scripts · API em camadas · SPA no frontend · autenticação centralizada por SSO com papéis e permissões · ambientes separados com esteira de deploy |
-| **Stack** | `SQL Server` `T-SQL` `Django` `FastAPI` `React` `Docker` `OAuth2/OIDC` |
+<details><summary>How it is built</summary>
 
-| Plataforma de IA | Busca semântica e resposta assistida sobre acervo próprio |
-|:--|:--|
-| **O que faz** | Indexa documentos em representações vetoriais, responde perguntas citando a base que sustentou a resposta, e reconhece quando a base não cobre a pergunta em vez de inventar. |
-| **O que proporciona** | Conhecimento preso em PDFs e na cabeça de poucos especialistas vira consultável em segundos, com a fonte sempre à vista. E o custo fica previsível: inferência local onde cabe, nuvem apenas onde é necessário. |
-| **Arquitetura** | Banco vetorial para busca semântica · inferência local em servidores ARM · gateway de modelos com roteamento por nível de sensibilidade do dado · avaliação automatizada da qualidade das respostas · entrega contínua por runner self-hosted |
-| **Stack** | `FastAPI` `pgvector` `Ollama` `LiteLLM` `DSPy` `Oracle Cloud` `GitHub Actions` |
+Multitenant with isolation per organisation, queues for heavy work, documents generated on the server, sensitive data encrypted at rest and an in-house design system.
 
-| Dashboards de gestão | Do protótipo analítico ao sistema de produção |
-|:--|:--|
-| **O que faz** | Consolida dados de bancos corporativos e de ferramentas de gestão em visões por papel, com recorte automático por entidade e perfil de quem está olhando. |
-| **O que proporciona** | Tira o indicador do relatório mensal e coloca na tela, atualizado. Cada gestor vê exatamente o seu escopo — e o que era protótipo de analista vira sistema com controle de acesso, testes e deploy, sem depender de quem o escreveu. |
-| **Arquitetura** | Separação cliente/servidor · autorização por papel e por entidade aplicada no backend · cache das consultas pesadas · containerização completa · integração com APIs de terceiros |
-| **Stack** | `Angular` `Django` `SQL Server` `ng-zorro` `REST APIs` |
+Django, DRF, PostgreSQL, Celery, Angular, React, Tailwind, Docker
 
-## Arquitetura de referência
+</details>
 
-O padrão que se repete nos sistemas acima — quatro camadas de domínio e um conjunto de preocupações transversais que atravessa todas elas.
+<a href="https://thiago-mi.github.io/#escuta"><img src="assets/escuta.svg" alt="Social Listening" width="100%"></a>
 
-<img src="assets/arquitetura.svg" alt="Arquitetura de referência: interface, aplicação, dados, inteligência e camada transversal" width="100%">
+It takes what citizens report to the ombudsman, suggests topics for each message and checks whether public portals show what the law requires. You can point at the exact word behind each classification.
 
-## Stack
+**[Write a complaint and see it sorted](https://thiago-mi.github.io/#escuta)**
 
-<img src="assets/stack.svg" alt="Stack por domínio: produto, backend, dados, IA e infraestrutura" width="100%">
+<details><summary>How it is built</summary>
 
-## Como eu trabalho
+Ingestion that normalises different formats, a rule-based classifier with several topics per text, collection with an automated browser and history per run.
 
-| | |
-|:--|:--|
-| **Número não sai de LLM** | Número, selo e prazo saem de engine determinístico, testável e auditável. IA entra onde a resposta é texto, não onde a resposta é consequência. |
-| **Dado real antes de pronto** | Teste sintético prova que o código roda; só dado real prova que o modelo do domínio está certo. |
-| **Round-trips antes de query** | Lentidão atribuída à rede quase sempre é arquitetura de chamada, não plano de execução. |
-| **Isolamento se verifica tela a tela** | Modais incluídos. "Sem entidade atribuída" nunca pode significar "vê tudo". |
-| **Script aplicado é imutável** | Parâmetro novo vai no fim da assinatura — no meio, ele grava no campo errado e não levanta erro nenhum. |
-| **Build de produção antes do commit** | Verificador de tipos e suíte de testes não pegam erro de template; só o build pega. |
+Python, Playwright, PostgreSQL
 
-## Pesquisa
+</details>
 
-| Geração de ECG sintético para diagnósticos raros | Trabalho de conclusão · Engenharia de Computação |
-|:--|:--|
-| **O problema** | Datasets de eletrocardiograma são severamente desbalanceados: as classes clinicamente mais críticas são justamente as que têm menos exemplos, e o recall dos classificadores desaba exatamente onde errar custa mais. |
-| **A proposta** | Gerar exemplos sintéticos das classes minoritárias para reequilibrar o treino, e medir o ganho real sobre os classificadores. |
-| **O trabalho** | Classificação multirrótulo de ECG de 12 derivações tratado como imagem · arquiteturas com mecanismos de atenção e transfer learning · painel web próprio para conduzir os experimentos, com comparação A/B, teste de significância estatística, análise de fidelidade das amostras e inspeção visual dos exames. |
-| **Stack** | `TensorFlow` `Keras` `Python` `Django` `React` `LaTeX` |
+<a href="https://thiago-mi.github.io/#erp"><img src="assets/erp.svg" alt="Corporate ERP" width="100%"></a>
 
-## Formação
+Contracts, finance, tax and sales in a single source. Finance closes the month knowing which contract each figure came from.
 
-| Curso | Instituição | Situação |
-|:--|:--|:--|
-| Engenharia de Computação | CEFET-MG — campus Divinópolis | Em conclusão |
+**[Change a contract and trace the amount](https://thiago-mi.github.io/#erp)**
 
-## Contato
+<details><summary>How it is built</summary>
 
-Aberto a **oportunidades full stack e de dados/IA**, e a **projetos sob demanda**.
+Domain modelled in the database with versioned scripts, layered API, single sign-on with roles and permissions, separate environments with a deployment pipeline.
 
-[![Email](https://img.shields.io/badge/engcmpthiagom%40gmail.com-0f62fe?style=flat-square&logo=gmail&logoColor=white)](mailto:engcmpthiagom@gmail.com)
-[![GitHub](https://img.shields.io/badge/%40Thiago--Mi-393939?style=flat-square&logo=github&logoColor=white)](https://github.com/Thiago-Mi)
+SQL Server, T-SQL, Django, FastAPI, React, Docker, OAuth2/OIDC
 
-<sub>Os sistemas descritos acima foram desenvolvidos sob contrato e seu código é privado. O que está aqui é a arquitetura e o propósito, sem identificação de clientes ou dados de operação — e posso aprofundar decisões técnicas e trade-offs em conversa.</sub>
+</details>
 
-<sub>Interface construída sobre o <a href="https://v10.carbondesignsystem.com/">IBM Carbon Design System v10</a>, tema Gray 100, com tipografia IBM Plex.</sub>
+<a href="https://thiago-mi.github.io/#ia"><img src="assets/ia.svg" alt="AI Platform" width="100%"></a>
+
+It answers questions over private documents and cites the source. When the base does not cover the subject, it says it does not know instead of making something up.
+
+**[Ask something it refuses to answer](https://thiago-mi.github.io/#ia)**
+
+<details><summary>How it is built</summary>
+
+Vector database, local inference on ARM servers, model routing by data sensitivity, automatic evaluation of answers and continuous delivery on a self-hosted runner.
+
+FastAPI, pgvector, Ollama, LiteLLM, DSPy, Oracle Cloud, GitHub Actions
+
+</details>
+
+<a href="https://thiago-mi.github.io/#dashboards"><img src="assets/dashboards.svg" alt="Management dashboards" width="100%"></a>
+
+They bring corporate databases and management tools together in one view per role. Each manager opens the same address and sees only what is theirs.
+
+**[Switch users and see the scope change](https://thiago-mi.github.io/#dashboards)**
+
+<details><summary>How it is built</summary>
+
+Authorisation by role and entity on the server, caching of heavy queries, fully containerised and integrated with third-party APIs.
+
+Angular, Django, SQL Server, ng-zorro, REST
+
+</details>
+
+<a href="https://thiago-mi.github.io/#ecg"><img src="assets/ecg.svg" alt="Synthetic ECG for rare diagnoses" width="100%"></a>
+
+Final thesis at CEFET-MG. The most serious conditions are the ones with the fewest examples, and that is where the classifier fails. The proposal is to generate synthetic exams of those classes and measure whether the classifier really improves.
+
+**[Try to recognise the rhythm](https://thiago-mi.github.io/#ecg)**
+
+<details><summary>How it is built</summary>
+
+Multi-label classification of 12-lead ECG treated as an image, attention mechanisms and transfer learning, and an in-house dashboard for the experiments with A/B comparison and significance testing.
+
+TensorFlow, Keras, Python, Django, React, LaTeX
+
+</details>
+
+## What running systems in production taught me
+
+- **Numbers don’t come from a language model.** Scores, seals and deadlines come from rules you can test and audit. AI comes in where the answer is text.
+- **Real data before “done”.** A synthetic test proves the code runs. Only real data proves the model is right.
+- **Count trips to the database before tuning the query.** Slowness blamed on the network is almost always the way calls are made.
+- **Isolation is checked screen by screen.** An empty filter can never mean access to everything.
+- **An applied script never changes.** A new parameter goes at the end of the signature. In the middle, it writes to the wrong field without warning.
+- **Production build before the commit.** Type checks and tests miss template errors.
+
+## Contact
+
+I am finishing Computer Engineering at CEFET-MG, in Divinópolis, Brazil. Open to **full stack, data and AI** roles and to **freelance projects**: [engcmpthiagom@gmail.com](mailto:engcmpthiagom@gmail.com) or [LinkedIn](https://www.linkedin.com/in/thiago-ma/).
